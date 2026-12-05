@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 02:55+0000\n"
+"POT-Creation-Date: 2026-12-05 02:47+0000\n"
 "PO-Revision-Date: 2026-09-27 07:18+0000\n"
 "Last-Translator: Priit Jõerüüt "
 "<jrtkbfdr@users.noreply.translate.fedoraproject.org>\n"
@@ -145,9 +145,11 @@ msgstr ""
 #: pkg/kdump/kdump-view.jsx:358 pkg/lib/cockpit-components-dialog.jsx:114
 #: pkg/lib/cockpit-components-shutdown.jsx:223
 #: pkg/lib/cockpit-connect-ssh.tsx:175 pkg/lib/cockpit-connect-ssh.tsx:488
-#: pkg/lib/cockpit/dialog.tsx:1612 pkg/lib/superuser-dialogs.tsx:213
+#: pkg/lib/cockpit/dialog.tsx:1624 pkg/lib/superuser-dialogs.tsx:213
 #: pkg/lib/superuser-dialogs.tsx:250 pkg/lib/superuser-dialogs.tsx:306
-#: pkg/metrics/metrics.jsx:1490 pkg/networkmanager/dialogs-common.jsx:146
+#: pkg/metrics/metrics.jsx:1490
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:252
+#: pkg/networkmanager/dialogs-common.jsx:146
 #: pkg/networkmanager/firewall.jsx:728 pkg/networkmanager/firewall.jsx:918
 #: pkg/networkmanager/firewall.jsx:942 pkg/packagekit/autoupdates.jsx:441
 #: pkg/packagekit/kpatch.tsx:331 pkg/packagekit/restartservices-dialog.tsx:125
@@ -164,7 +166,7 @@ msgstr ""
 #: pkg/systemd/overview-cards/realmd.jsx:441
 #: pkg/systemd/overview-cards/tuned-dialog.jsx:311
 #: pkg/systemd/service-details.jsx:82 pkg/systemd/service-details.jsx:804
-#: pkg/systemd/terminal.jsx:287 pkg/systemd/timer-dialog.jsx:376
+#: pkg/systemd/terminal.jsx:288 pkg/systemd/timer-dialog.jsx:376
 msgid "Cancel"
 msgstr "Katkesta"
 
@@ -363,9 +365,10 @@ msgstr "Kaugühendus CIFS/SMB abil"
 msgid "No configuration found"
 msgstr "Ühtegi seadistust ei leidu"
 
-#: pkg/kdump/kdump-view.jsx:504 pkg/networkmanager/firewall.jsx:103
-#: pkg/packagekit/autoupdates.jsx:519 pkg/packagekit/kpatch.tsx:242
-#: pkg/shell/hosts.tsx:247 pkg/shell/nav.tsx:413
+#: pkg/kdump/kdump-view.jsx:504
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:137
+#: pkg/networkmanager/firewall.jsx:103 pkg/packagekit/autoupdates.jsx:519
+#: pkg/packagekit/kpatch.tsx:242 pkg/shell/hosts.tsx:247 pkg/shell/nav.tsx:413
 #: pkg/storaged/crypto/keyslots.jsx:733 pkg/storaged/nfs/nfs.jsx:298
 #: pkg/systemd/service-details.jsx:148
 msgid "Edit"
@@ -376,7 +379,7 @@ msgid "Reading..."
 msgstr ""
 
 #: pkg/kdump/kdump-view.jsx:516 pkg/networkmanager/firewall.jsx:867
-#: pkg/networkmanager/network-interface.jsx:187
+#: pkg/networkmanager/network-interface.jsx:84
 #: pkg/systemd/overview-cards/tuned-dialog.jsx:213
 msgid "None"
 msgstr "Puudub"
@@ -671,11 +674,11 @@ msgstr "Sobilik salasõna"
 msgid "Weak password"
 msgstr "Nõrk salasõna"
 
-#: pkg/lib/cockpit-components-password.tsx:135 pkg/lib/cockpit/dialog.tsx:1777
+#: pkg/lib/cockpit-components-password.tsx:135 pkg/lib/cockpit/dialog.tsx:1789
 msgid "Hide password"
 msgstr "Peida salasõna"
 
-#: pkg/lib/cockpit-components-password.tsx:135 pkg/lib/cockpit/dialog.tsx:1777
+#: pkg/lib/cockpit-components-password.tsx:135 pkg/lib/cockpit/dialog.tsx:1789
 msgid "Show password"
 msgstr "Näita salasõna"
 
@@ -1025,7 +1028,8 @@ msgstr "Autentimine"
 
 #: pkg/lib/cockpit-connect-ssh.tsx:432 pkg/lib/cockpit-connect-ssh.tsx:442
 #: pkg/lib/superuser-dialogs.tsx:176
-#: pkg/networkmanager/network-interface.jsx:195 pkg/shell/credentials.tsx:113
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:236
+#: pkg/networkmanager/network-interface.jsx:156 pkg/shell/credentials.tsx:113
 #: pkg/shell/credentials.tsx:172 pkg/shell/credentials.tsx:296
 #: pkg/shell/hosts_dialog.jsx:1036 pkg/shell/hosts_dialog.jsx:1045
 #: pkg/static/login.html:113 pkg/storaged/iscsi/create-dialog.jsx:20
@@ -1125,14 +1129,20 @@ msgstr "Cockpit ei saanud antud hostiga ühendust."
 msgid "Too much data"
 msgstr "Liiga palju andmeid"
 
-#: pkg/lib/cockpit/dialog.tsx:1500
+#: pkg/lib/cockpit/dialog.tsx:1512
 msgid "Error during initialization"
 msgstr ""
 
-#: pkg/lib/cockpit/dialog.tsx:1524 pkg/lib/cockpit/dialog.tsx:1527
+#: pkg/lib/cockpit/dialog.tsx:1536 pkg/lib/cockpit/dialog.tsx:1539
 #: pkg/networkmanager/interfaces.js:895 pkg/storaged/mdraid/mdraid-disk.jsx:57
 msgid "Failed"
 msgstr "Ebaõnnestunud"
+
+#: pkg/lib/cockpit/dialog.tsx:2008
+#, fuzzy
+#| msgid "No description available"
+msgid "No options available"
+msgstr "Kirjeldust ei leidu"
 
 #: pkg/lib/cockpit/react/FileChooser.tsx:178
 msgid "Home"
@@ -1312,9 +1322,9 @@ msgstr "Muu"
 #: pkg/lib/machine-info.js:223 pkg/lib/machine-info.js:225
 #: pkg/lib/machine-info.js:232 pkg/lib/machine-info.js:234
 #: pkg/lib/machine-info.js:238 pkg/networkmanager/interfaces.js:538
-#: pkg/networkmanager/interfaces.js:911 pkg/networkmanager/interfaces.js:1163
-#: pkg/networkmanager/network-interface.jsx:402
-#: pkg/networkmanager/network-interface.jsx:404 pkg/storaged/swap/swap.jsx:102
+#: pkg/networkmanager/interfaces.js:911 pkg/networkmanager/interfaces.js:1165
+#: pkg/networkmanager/network-interface.jsx:320
+#: pkg/networkmanager/network-interface.jsx:322 pkg/storaged/swap/swap.jsx:102
 #: pkg/systemd/hw-detect.js:71 pkg/systemd/hw-detect.js:80
 #: pkg/systemd/hw-detect.js:87 pkg/systemd/hw-detect.js:90
 #: pkg/systemd/hw-detect.js:97 pkg/systemd/hw-detect.js:98
@@ -1825,7 +1835,7 @@ msgstr ""
 
 #: pkg/metrics/metrics.jsx:929 pkg/metrics/metrics.jsx:1553
 #: pkg/metrics/metrics.jsx:1924 pkg/metrics/metrics.jsx:1937
-#: pkg/networkmanager/network-interface.jsx:1092
+#: pkg/networkmanager/network-interface.jsx:987
 msgid "Network"
 msgstr "Võrk"
 
@@ -1983,38 +1993,201 @@ msgid "Overview"
 msgstr "Ülevaade"
 
 #: pkg/networkmanager/anaconda/anaconda-main.tsx:37
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:192
 #, fuzzy
 #| msgid "Connect"
 msgid "Connected"
 msgstr "Ühenda"
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:37 pkg/shell/failures.tsx:97
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:37
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:192
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:267
+#: pkg/shell/failures.tsx:97
 msgid "Disconnected"
 msgstr "Ühendamata"
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:106
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:104
 msgid "Wireless"
 msgstr ""
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:109
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:107
 msgid "Wired"
 msgstr ""
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:112
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:110
 #, fuzzy
 #| msgid "Network bond"
 msgid "No networks found"
 msgstr "Kernelis agregeeritud võrguliides"
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:126
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:118
 #, fuzzy
 #| msgid "No interfaces available"
 msgid "No interface selected"
 msgstr "Ühtegi liidest pole saadaval"
 
-#: pkg/networkmanager/anaconda/anaconda-main.tsx:127
+#: pkg/networkmanager/anaconda/anaconda-main.tsx:119
 msgid "Select a network interface to configure the connection."
 msgstr ""
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:70
+#: pkg/networkmanager/network-interface.jsx:407
+msgid "Unknown configuration"
+msgstr ""
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:75
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:77
+#, fuzzy
+#| msgid "No configuration found"
+msgid "Not configured"
+msgstr "Ühtegi seadistust ei leidu"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:98
+#: pkg/networkmanager/network-main.jsx:196
+#: pkg/networkmanager/network-main.jsx:212
+msgid "IP address"
+msgstr "IP aadress"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:103
+#, fuzzy
+#| msgid "Default"
+msgid "Default gateway"
+msgstr "Vaikimisi"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:108
+#: pkg/networkmanager/ip-settings.jsx:289
+msgid "DNS"
+msgstr "Nimeserver"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:126
+#, fuzzy
+#| msgid "Configuration"
+msgid "IP configuration"
+msgstr "Seadistus"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:187
+#: pkg/networkmanager/interfaces.js:877 pkg/networkmanager/interfaces.js:1628
+#: pkg/networkmanager/interfaces.js:1635
+#: pkg/networkmanager/network-interface.jsx:377
+msgid "Inactive"
+msgstr "Pole aktiivne"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:216
+msgid "Enable device during installation"
+msgstr ""
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:228
+#, fuzzy
+#| msgid "Connect automatically"
+msgid "Connect automatically on reboot"
+msgstr "Ühenda automaatselt"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:249
+#, fuzzy
+#| msgid "Connect to hidden network"
+msgid "Join another network"
+msgstr "Ühenda peidetud võrguga"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:260
+#: pkg/networkmanager/network-interface.jsx:386 pkg/packagekit/updates.jsx:1066
+#: pkg/systemd/service-details.jsx:727
+msgid "Status"
+msgstr "Seisund"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:266
+#, fuzzy
+#| msgid "Network bond"
+msgid "Network joined"
+msgstr "Kernelis agregeeritud võrguliides"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:273
+#, fuzzy
+#| msgid "Security"
+msgid "Security type"
+msgstr "Turvalisus"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:279
+#, fuzzy
+#| msgid "Bad setting"
+msgid "IP settings"
+msgstr "Halb seadistus"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:281
+#: pkg/networkmanager/network-interface.jsx:690
+msgid "IPv4"
+msgstr "IPv4"
+
+#: pkg/networkmanager/anaconda/anaconda-network-interface.tsx:289
+#: pkg/networkmanager/network-interface.jsx:691
+msgid "IPv6"
+msgstr "IPv6"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:85
+#, fuzzy
+#| msgid "Select an option"
+msgid "Select a network"
+msgstr "Vali valik"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:104
+#: pkg/networkmanager/network-interface.jsx:106
+msgid "Password can not be empty"
+msgstr "Salasõna ei tohi jääda tühjaks"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:112
+#: pkg/networkmanager/network-interface.jsx:100
+msgid "SSID can not be empty"
+msgstr "SSID (võrgutunnus) ei saa jääda tühjaks"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:132
+#, fuzzy
+#| msgid "Connect to hidden network"
+msgid "Connect to a hidden network"
+msgstr "Ühenda peidetud võrguga"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:153
+#, fuzzy
+#| msgid "Security"
+msgid "Secured"
+msgstr "Turvalisus"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:154
+#: pkg/networkmanager/utils.ts:485
+msgid "Unsecured"
+msgstr ""
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:191
+#: pkg/networkmanager/network-interface.jsx:124
+msgid "Failed to connect"
+msgstr "Ühendamine ei õnnestunud"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:193
+#: pkg/networkmanager/network-interface.jsx:126
+msgid "Check your password."
+msgstr "Kontrolli oma salasõna."
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:213
+#, fuzzy
+#| msgid "$0 network"
+#| msgid_plural "$0 networks"
+msgid "Join a network"
+msgstr "$0 võrk"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:225
+#: pkg/networkmanager/network-interface.jsx:144
+msgid "Network name"
+msgstr "Võrgu nimi"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:228
+#: pkg/networkmanager/network-interface.jsx:148
+msgid "Security"
+msgstr "Turvalisus"
+
+#: pkg/networkmanager/anaconda/anaconda-wireless-dialog.tsx:249
+#: pkg/networkmanager/network-interface.jsx:165
+#: pkg/networkmanager/network-interface.jsx:886
+#: pkg/networkmanager/network-interface.jsx:887 pkg/shell/hosts_dialog.jsx:272
+msgid "Connect"
+msgstr "Ühenda"
 
 #: pkg/networkmanager/bond.jsx:29 pkg/networkmanager/team.jsx:26
 msgid "Round robin"
@@ -2083,8 +2256,7 @@ msgstr "Liidesed"
 msgid "MAC"
 msgstr "MAC-aadress"
 
-#: pkg/networkmanager/bond.jsx:164
-#: pkg/networkmanager/network-interface.jsx:1093
+#: pkg/networkmanager/bond.jsx:164 pkg/networkmanager/network-interface.jsx:988
 msgid "Mode"
 msgstr "Režiim"
 
@@ -2236,8 +2408,8 @@ msgstr ""
 msgid "Add"
 msgstr "Lisa"
 
-#: pkg/networkmanager/dialogs-common.jsx:242
-#: pkg/networkmanager/network-interface.jsx:553
+#: pkg/networkmanager/dialogs-common.jsx:245
+#: pkg/networkmanager/network-interface.jsx:470
 #: pkg/storaged/btrfs/volume.jsx:178 pkg/storaged/crypto/encryption.jsx:220
 #: pkg/storaged/crypto/encryption.jsx:223
 #: pkg/storaged/filesystem/filesystem.jsx:134
@@ -2253,13 +2425,13 @@ msgstr "Lisa"
 msgid "edit"
 msgstr "muuda"
 
-#: pkg/networkmanager/dialogs-common.jsx:304
+#: pkg/networkmanager/dialogs-common.jsx:307
 msgid ""
 "Creating this $0 will break the connection to the server, and will make the "
 "administration UI unavailable."
 msgstr ""
 
-#: pkg/networkmanager/dialogs-common.jsx:305
+#: pkg/networkmanager/dialogs-common.jsx:308
 msgid "Create it"
 msgstr "Loo see"
 
@@ -2294,7 +2466,7 @@ msgstr "Muuda „$0“ teenust"
 
 #: pkg/networkmanager/firewall.jsx:105 pkg/networkmanager/firewall.jsx:151
 #: pkg/networkmanager/firewall.jsx:165 pkg/networkmanager/firewall.jsx:939
-#: pkg/networkmanager/network-interface.jsx:1256
+#: pkg/networkmanager/network-interface.jsx:1129
 #: pkg/sosreport/sosreport.jsx:372 pkg/sosreport/sosreport.jsx:463
 #: pkg/storaged/btrfs/subvolume.jsx:239 pkg/storaged/btrfs/subvolume.jsx:386
 #: pkg/storaged/btrfs/volume.jsx:67 pkg/storaged/legacy-vdo/legacy-vdo.jsx:108
@@ -2553,7 +2725,7 @@ msgstr "Lisa uus tsoon"
 
 #: pkg/networkmanager/firewall.jsx:1084 pkg/networkmanager/index.html:9
 #: pkg/networkmanager/manifest.json:0
-#: pkg/networkmanager/network-interface.jsx:1233
+#: pkg/networkmanager/network-interface.jsx:1106
 #: src/appstream/org.cockpit_project.cockpit_networkmanager.metainfo.xml.in:5
 msgid "Networking"
 msgstr "Võrgundus"
@@ -2595,12 +2767,6 @@ msgstr "Vigane nimeserveri aadress: $0"
 #: pkg/networkmanager/interfaces.js:875 pkg/packagekit/kpatch.tsx:251
 msgid "Not available"
 msgstr "Pole saadaval"
-
-#: pkg/networkmanager/interfaces.js:877 pkg/networkmanager/interfaces.js:1626
-#: pkg/networkmanager/interfaces.js:1633
-#: pkg/networkmanager/network-interface.jsx:459
-msgid "Inactive"
-msgstr "Pole aktiivne"
 
 #: pkg/networkmanager/interfaces.js:879
 msgid "Preparing"
@@ -2650,15 +2816,15 @@ msgstr "AP"
 msgid "Mesh"
 msgstr ""
 
-#: pkg/networkmanager/interfaces.js:1628
+#: pkg/networkmanager/interfaces.js:1630
 msgid "No carrier"
 msgstr ""
 
-#: pkg/networkmanager/interfaces.js:1657
+#: pkg/networkmanager/interfaces.js:1702
 msgid "Part of $0"
 msgstr "Osa tervikust: $0"
 
-#: pkg/networkmanager/interfaces.js:1945
+#: pkg/networkmanager/interfaces.js:1999
 msgid ""
 "Changing the settings will break the connection to the server, and will make "
 "the administration UI unavailable."
@@ -2666,14 +2832,39 @@ msgstr ""
 "Seadistuste muutmisel katkeb ühendus serveriga ja haldusliides pole enam "
 "saadaval."
 
-#: pkg/networkmanager/interfaces.js:1946
+#: pkg/networkmanager/interfaces.js:2000
 msgid "Change the settings"
 msgstr "Muuda seadistusi"
+
+#: pkg/networkmanager/interfaces.js:2198
+#: pkg/networkmanager/network-interface-members.jsx:64
+msgid ""
+"Switching on $0 will break the connection to the server, and will make the "
+"administration UI unavailable."
+msgstr ""
+
+#: pkg/networkmanager/interfaces.js:2199
+#: pkg/networkmanager/network-interface-members.jsx:65
+msgid "Switch on $0"
+msgstr ""
+
+#: pkg/networkmanager/interfaces.js:2217
+#: pkg/networkmanager/network-interface-members.jsx:73
+msgid ""
+"Switching off $0 will break the connection to the server, and will make the "
+"administration UI unavailable."
+msgstr ""
+
+#: pkg/networkmanager/interfaces.js:2218
+#: pkg/networkmanager/network-interface-members.jsx:54
+#: pkg/networkmanager/network-interface-members.jsx:74
+msgid "Switch off $0"
+msgstr ""
 
 #: pkg/networkmanager/ip-settings.jsx:28 pkg/networkmanager/ip-settings.jsx:296
 #: pkg/networkmanager/ip-settings.jsx:342
 #: pkg/networkmanager/ip-settings.jsx:388 pkg/networkmanager/mtu.jsx:65
-#: pkg/networkmanager/network-interface.jsx:582
+#: pkg/networkmanager/network-interface.jsx:499
 msgid "Automatic"
 msgstr "Automaatne"
 
@@ -2744,10 +2935,6 @@ msgstr "Eemalda objekt"
 #: pkg/networkmanager/ip-settings.jsx:420
 msgid "Gateway"
 msgstr "Võrgulüüs"
-
-#: pkg/networkmanager/ip-settings.jsx:289
-msgid "DNS"
-msgstr "Nimeserver"
 
 #: pkg/networkmanager/ip-settings.jsx:297
 #: pkg/networkmanager/ip-settings.jsx:302
@@ -2880,31 +3067,6 @@ msgstr ""
 msgid "Set to"
 msgstr ""
 
-#: pkg/networkmanager/network-interface-members.jsx:54
-#: pkg/networkmanager/network-interface-members.jsx:74
-#: pkg/networkmanager/network-interface.jsx:365
-msgid "Switch off $0"
-msgstr ""
-
-#: pkg/networkmanager/network-interface-members.jsx:64
-#: pkg/networkmanager/network-interface.jsx:345
-msgid ""
-"Switching on $0 will break the connection to the server, and will make the "
-"administration UI unavailable."
-msgstr ""
-
-#: pkg/networkmanager/network-interface-members.jsx:65
-#: pkg/networkmanager/network-interface.jsx:346
-msgid "Switch on $0"
-msgstr ""
-
-#: pkg/networkmanager/network-interface-members.jsx:73
-#: pkg/networkmanager/network-interface.jsx:364
-msgid ""
-"Switching off $0 will break the connection to the server, and will make the "
-"administration UI unavailable."
-msgstr ""
-
 #: pkg/networkmanager/network-interface-members.jsx:96
 msgid ""
 "Removing $0 will break the connection to the server, and will make the "
@@ -2950,50 +3112,20 @@ msgstr ""
 msgid "Receiving"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:93
-msgid "SSID can not be empty"
-msgstr "SSID (võrgutunnus) ei saa jääda tühjaks"
-
-#: pkg/networkmanager/network-interface.jsx:99
-msgid "Password can not be empty"
-msgstr "Salasõna ei tohi jääda tühjaks"
-
-#: pkg/networkmanager/network-interface.jsx:160
-msgid "Failed to connect"
-msgstr "Ühendamine ei õnnestunud"
-
-#: pkg/networkmanager/network-interface.jsx:162
-msgid "Check your password."
-msgstr "Kontrolli oma salasõna."
-
-#: pkg/networkmanager/network-interface.jsx:173
-msgid "Connect to $0"
-msgstr "Ühenda $0 võrguga"
-
-#: pkg/networkmanager/network-interface.jsx:173
-#: pkg/networkmanager/network-interface.jsx:1073
-msgid "Connect to hidden network"
-msgstr "Ühenda peidetud võrguga"
-
-#: pkg/networkmanager/network-interface.jsx:180
-msgid "Network name"
-msgstr "Võrgu nimi"
-
-#: pkg/networkmanager/network-interface.jsx:184
-msgid "Security"
-msgstr "Turvalisus"
-
-#: pkg/networkmanager/network-interface.jsx:188
+#: pkg/networkmanager/network-interface.jsx:85
 msgid "WPA/WPA2 Personal"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:204
-#: pkg/networkmanager/network-interface.jsx:991
-#: pkg/networkmanager/network-interface.jsx:992 pkg/shell/hosts_dialog.jsx:272
-msgid "Connect"
-msgstr "Ühenda"
+#: pkg/networkmanager/network-interface.jsx:137
+msgid "Connect to $0"
+msgstr "Ühenda $0 võrguga"
 
-#: pkg/networkmanager/network-interface.jsx:318
+#: pkg/networkmanager/network-interface.jsx:137
+#: pkg/networkmanager/network-interface.jsx:968
+msgid "Connect to hidden network"
+msgstr "Ühenda peidetud võrguga"
+
+#: pkg/networkmanager/network-interface.jsx:279
 msgid ""
 "Deleting $0 will break the connection to the server, and will make the "
 "administration UI unavailable."
@@ -3001,265 +3133,248 @@ msgstr ""
 "„$0“ ühenduse eemaldamisega katkeb ühendus serveriga ja haldusliides pole "
 "enam saadaval."
 
-#: pkg/networkmanager/network-interface.jsx:319
+#: pkg/networkmanager/network-interface.jsx:280
 #: pkg/users/delete-account-dialog.js:39
 msgid "Delete $0"
 msgstr "Kustuta $0"
 
-#: pkg/networkmanager/network-interface.jsx:376
-#: pkg/networkmanager/network-interface.jsx:390
-#: pkg/networkmanager/network-interface.jsx:632
+#: pkg/networkmanager/network-interface.jsx:294
+#: pkg/networkmanager/network-interface.jsx:308
+#: pkg/networkmanager/network-interface.jsx:549
 msgid "Bond"
 msgstr "Kernelis agregeeritud võrguliides"
 
-#: pkg/networkmanager/network-interface.jsx:378
-#: pkg/networkmanager/network-interface.jsx:392
-#: pkg/networkmanager/network-interface.jsx:657
+#: pkg/networkmanager/network-interface.jsx:296
+#: pkg/networkmanager/network-interface.jsx:310
+#: pkg/networkmanager/network-interface.jsx:574
 msgid "Team"
 msgstr "Kasutajakeskkonnas agregeeritud võrguliides"
 
-#: pkg/networkmanager/network-interface.jsx:380
-#: pkg/networkmanager/network-interface.jsx:394
-#: pkg/networkmanager/network-interface.jsx:754
+#: pkg/networkmanager/network-interface.jsx:298
+#: pkg/networkmanager/network-interface.jsx:312
+#: pkg/networkmanager/network-interface.jsx:671
 msgid "VLAN"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:382
-#: pkg/networkmanager/network-interface.jsx:396
-#: pkg/networkmanager/network-interface.jsx:714
+#: pkg/networkmanager/network-interface.jsx:300
+#: pkg/networkmanager/network-interface.jsx:314
+#: pkg/networkmanager/network-interface.jsx:631
 msgid "Bridge"
 msgstr "Võrgusild"
 
-#: pkg/networkmanager/network-interface.jsx:386
-#: pkg/networkmanager/network-interface.jsx:400
+#: pkg/networkmanager/network-interface.jsx:304
+#: pkg/networkmanager/network-interface.jsx:318
 msgid "Unknown \"$0\""
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:442
+#: pkg/networkmanager/network-interface.jsx:360
 msgid "Carrier"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:444
+#: pkg/networkmanager/network-interface.jsx:362
 msgid "No"
 msgstr "Ei"
 
-#: pkg/networkmanager/network-interface.jsx:444
+#: pkg/networkmanager/network-interface.jsx:362
 msgid "Yes"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:468 pkg/packagekit/updates.jsx:1066
-#: pkg/systemd/service-details.jsx:727
-msgid "Status"
-msgstr "Seisund"
-
-#: pkg/networkmanager/network-interface.jsx:489
-msgid "Unknown configuration"
-msgstr ""
-
-#: pkg/networkmanager/network-interface.jsx:498
+#: pkg/networkmanager/network-interface.jsx:416
 msgid "Additional address $val"
 msgstr "Täiendav aadress $val"
 
-#: pkg/networkmanager/network-interface.jsx:498
+#: pkg/networkmanager/network-interface.jsx:416
 msgid "Address $val"
 msgstr "Aadress $val"
 
-#: pkg/networkmanager/network-interface.jsx:503
+#: pkg/networkmanager/network-interface.jsx:421
 msgid "Gateway $gateway"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:507
+#: pkg/networkmanager/network-interface.jsx:425
 msgid "Additional DNS $val"
 msgstr "Täiendav nimeserver $val"
 
-#: pkg/networkmanager/network-interface.jsx:507
+#: pkg/networkmanager/network-interface.jsx:425
 msgid "DNS $val"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:510
+#: pkg/networkmanager/network-interface.jsx:428
 msgid "Additional DNS search domains $val"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:510
+#: pkg/networkmanager/network-interface.jsx:428
 msgid "DNS search domains $val"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:520
+#: pkg/networkmanager/network-interface.jsx:438
 msgid "General"
 msgstr "Üldine"
 
-#: pkg/networkmanager/network-interface.jsx:528
+#: pkg/networkmanager/network-interface.jsx:445
 msgid "Connect automatically"
 msgstr "Ühenda automaatselt"
 
-#: pkg/networkmanager/network-interface.jsx:585
+#: pkg/networkmanager/network-interface.jsx:502
 msgid "MTU"
 msgstr "MTU"
 
-#: pkg/networkmanager/network-interface.jsx:605 pkg/users/accounts-list.js:359
+#: pkg/networkmanager/network-interface.jsx:522 pkg/users/accounts-list.js:359
 msgid "Group"
 msgstr "Grupp"
 
-#: pkg/networkmanager/network-interface.jsx:626
+#: pkg/networkmanager/network-interface.jsx:543
 msgid "ARP monitoring"
 msgstr "ARP-i monitooring"
 
-#: pkg/networkmanager/network-interface.jsx:645
-#: pkg/networkmanager/network-interface.jsx:681
+#: pkg/networkmanager/network-interface.jsx:562
+#: pkg/networkmanager/network-interface.jsx:598
 msgid "Broken configuration"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:687
+#: pkg/networkmanager/network-interface.jsx:604
 msgid "Team port"
 msgstr "Kasutajakeskkonnas agregeeritud võrguliidese port"
 
-#: pkg/networkmanager/network-interface.jsx:702
+#: pkg/networkmanager/network-interface.jsx:619
 msgid "Spanning tree protocol"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:704
-#: pkg/networkmanager/network-interface.jsx:729
+#: pkg/networkmanager/network-interface.jsx:621
+#: pkg/networkmanager/network-interface.jsx:646
 msgid "Priority $priority"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:706
+#: pkg/networkmanager/network-interface.jsx:623
 msgid "Forward delay $forward_delay"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:708
+#: pkg/networkmanager/network-interface.jsx:625
 msgid "Hello time $hello_time"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:710
+#: pkg/networkmanager/network-interface.jsx:627
 msgid "Maximum message age $max_age"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:731
+#: pkg/networkmanager/network-interface.jsx:648
 msgid "Path cost $path_cost"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:733
+#: pkg/networkmanager/network-interface.jsx:650
 msgid "Hairpin mode"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:736
+#: pkg/networkmanager/network-interface.jsx:653
 msgid "Bridge port"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:750
+#: pkg/networkmanager/network-interface.jsx:667
 msgid "Parent $parent"
 msgstr "Ülemseade $parent"
 
-#: pkg/networkmanager/network-interface.jsx:751
+#: pkg/networkmanager/network-interface.jsx:668
 msgid "ID $id"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:767
+#: pkg/networkmanager/network-interface.jsx:684
 msgid "WireGuard"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:773
-msgid "IPv4"
-msgstr "IPv4"
-
-#: pkg/networkmanager/network-interface.jsx:774
-msgid "IPv6"
-msgstr "IPv6"
-
-#: pkg/networkmanager/network-interface.jsx:854
+#: pkg/networkmanager/network-interface.jsx:749
 msgid ""
 "Network password is not stored. Please forget and reconnect to this network."
 msgstr ""
 "Võrgu salasõna pole salvestatud. Palun unusta see võrk ja ühenda ta seejärel "
 "uuesti."
 
-#: pkg/networkmanager/network-interface.jsx:857
+#: pkg/networkmanager/network-interface.jsx:752
 msgid "Failed to connect to $0"
 msgstr "Ühendamine ei õnnestunud: $0"
 
-#: pkg/networkmanager/network-interface.jsx:934
+#: pkg/networkmanager/network-interface.jsx:829
 msgid "secured"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:935
+#: pkg/networkmanager/network-interface.jsx:830
 msgid "open"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:948
+#: pkg/networkmanager/network-interface.jsx:843
 msgid "Last connected: $0"
 msgstr "Viimati ühendatud: $0"
 
-#: pkg/networkmanager/network-interface.jsx:957
+#: pkg/networkmanager/network-interface.jsx:852
 msgid "Signal strength"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:966
+#: pkg/networkmanager/network-interface.jsx:861
 msgid "Not permitted to disconnect network"
 msgstr "Pole õigusi võrguühenduse katkestamiseks"
 
-#: pkg/networkmanager/network-interface.jsx:976
-#: pkg/networkmanager/network-interface.jsx:977
+#: pkg/networkmanager/network-interface.jsx:871
+#: pkg/networkmanager/network-interface.jsx:872
 #: pkg/storaged/iscsi/session.jsx:41
 msgid "Disconnect"
 msgstr "Katkesta ühendus"
 
-#: pkg/networkmanager/network-interface.jsx:985
+#: pkg/networkmanager/network-interface.jsx:880
 msgid "Not permitted to connect to network"
 msgstr "Pole õigusi võrguga ühendamiseks"
 
-#: pkg/networkmanager/network-interface.jsx:1018
-#: pkg/networkmanager/network-interface.jsx:1021
+#: pkg/networkmanager/network-interface.jsx:913
+#: pkg/networkmanager/network-interface.jsx:916
 msgid "Forget"
 msgstr "Unusta"
 
-#: pkg/networkmanager/network-interface.jsx:1040
+#: pkg/networkmanager/network-interface.jsx:935
 msgid "$0 hidden network"
 msgid_plural "$0 hidden networks"
 msgstr[0] "$0 peidetud võrk"
 msgstr[1] "$0 peidetud võrku"
 
-#: pkg/networkmanager/network-interface.jsx:1062
+#: pkg/networkmanager/network-interface.jsx:957
 msgid "Filter"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:1081
+#: pkg/networkmanager/network-interface.jsx:976
 msgid "Refresh"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:1087
-#: pkg/networkmanager/network-interface.jsx:1089
+#: pkg/networkmanager/network-interface.jsx:982
+#: pkg/networkmanager/network-interface.jsx:984
 msgid "Available networks"
 msgstr "Saadavalolevad võrgud"
 
-#: pkg/networkmanager/network-interface.jsx:1094
+#: pkg/networkmanager/network-interface.jsx:989
 msgid "Signal"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:1095
+#: pkg/networkmanager/network-interface.jsx:990
 msgid "Rate"
 msgstr ""
 
-#: pkg/networkmanager/network-interface.jsx:1096
+#: pkg/networkmanager/network-interface.jsx:991
 #, fuzzy
 #| msgid "Primary"
 msgid "Primary action"
 msgstr "Primaarne"
 
-#: pkg/networkmanager/network-interface.jsx:1097
+#: pkg/networkmanager/network-interface.jsx:992
 #, fuzzy
 #| msgid "File chooser actions"
 msgid "Secondary actions"
 msgstr "Toimingud failivalijas"
 
-#: pkg/networkmanager/network-interface.jsx:1206
+#: pkg/networkmanager/network-interface.jsx:1077
 msgid "Not permitted to configure network devices"
 msgstr "Sul pole õigusi võrguseadmete seadistamiseks"
 
-#: pkg/networkmanager/network-interface.jsx:1211
+#: pkg/networkmanager/network-interface.jsx:1084
 msgid "Enable or disable the device"
 msgstr "Lülita see seade sisse/välja"
 
-#: pkg/networkmanager/network-interface.jsx:1277
+#: pkg/networkmanager/network-interface.jsx:1150
 msgid "This device cannot be managed here."
 msgstr ""
 
@@ -3294,11 +3409,6 @@ msgstr[1] "$0 aktiivset tsooni"
 #: pkg/networkmanager/network-main.jsx:192
 msgid "Managed interfaces"
 msgstr "Hallatud võrguliidesed"
-
-#: pkg/networkmanager/network-main.jsx:196
-#: pkg/networkmanager/network-main.jsx:212
-msgid "IP address"
-msgstr "IP aadress"
 
 #: pkg/networkmanager/network-main.jsx:199
 #: pkg/networkmanager/network-main.jsx:215 pkg/packagekit/updates.jsx:710
@@ -3347,11 +3457,11 @@ msgstr "Võrguseadmed ja diagrammid eeldavad NetworkManageri olemasolu"
 msgid "Enable service"
 msgstr "Lülita teenus sisse"
 
-#: pkg/networkmanager/networkmanager.jsx:160
+#: pkg/networkmanager/networkmanager.jsx:159
 msgid "Network interface '$0' not found"
 msgstr "„$0“ võrguliidest ei leidu"
 
-#: pkg/networkmanager/networkmanager.jsx:161
+#: pkg/networkmanager/networkmanager.jsx:160
 msgid "Return to overview page"
 msgstr "Tagasi ülevaatelehele"
 
@@ -3419,19 +3529,19 @@ msgstr ""
 msgid "LACP key"
 msgstr "LACP-võti"
 
-#: pkg/networkmanager/utils.ts:47
+#: pkg/networkmanager/utils.ts:116
 msgid "Invalid prefix $0"
 msgstr "Vigane prefiks: $0"
 
-#: pkg/networkmanager/utils.ts:61
+#: pkg/networkmanager/utils.ts:130
 msgid "Invalid metric $0"
 msgstr ""
 
-#: pkg/networkmanager/utils.ts:138 pkg/networkmanager/utils.ts:243
+#: pkg/networkmanager/utils.ts:207 pkg/networkmanager/utils.ts:312
 msgid "Invalid address $0"
 msgstr "Vigane aadress: $0"
 
-#: pkg/networkmanager/utils.ts:191
+#: pkg/networkmanager/utils.ts:260
 msgid "Invalid prefix or netmask $0"
 msgstr "Vigane prefiks või võrgumask: $0"
 
@@ -4759,11 +4869,11 @@ msgstr "Stiil"
 msgid "Default"
 msgstr "Vaikimisi"
 
-#: pkg/shell/topnav.tsx:182 pkg/systemd/terminal.jsx:254
+#: pkg/shell/topnav.tsx:182 pkg/systemd/terminal.jsx:255
 msgid "Light"
 msgstr "Hele kujundus"
 
-#: pkg/shell/topnav.tsx:185 pkg/systemd/terminal.jsx:253
+#: pkg/shell/topnav.tsx:185 pkg/systemd/terminal.jsx:254
 msgid "Dark"
 msgstr "Tume kujundus"
 
@@ -8507,7 +8617,7 @@ msgstr ""
 "väljade järgi. Need on tühikutega eraldatud väärtused kujul VÄLI=VÄÄRTUS, "
 "kus väärtus võib olla ka komadega eraldatud võimalike väärtuste loend."
 
-#: pkg/systemd/logs.jsx:366 pkg/systemd/terminal.jsx:263
+#: pkg/systemd/logs.jsx:366 pkg/systemd/terminal.jsx:264
 msgid "Reset"
 msgstr "Lähtesta"
 
@@ -9600,37 +9710,37 @@ msgstr "Suurenda ühe võrra"
 msgid "Appearance"
 msgstr "Välimus"
 
-#: pkg/systemd/terminal.jsx:252
+#: pkg/systemd/terminal.jsx:253
 msgid "Black"
 msgstr "Must"
 
-#: pkg/systemd/terminal.jsx:255
+#: pkg/systemd/terminal.jsx:256
 msgid "White"
 msgstr "Valge"
 
-#: pkg/systemd/terminal.jsx:272
+#: pkg/systemd/terminal.jsx:273
 msgid "Unable to open directory"
 msgstr "Kausta avamine ei õnnestu"
 
-#: pkg/systemd/terminal.jsx:280
+#: pkg/systemd/terminal.jsx:281
 msgid "Running process prevents directory change"
 msgstr "Töötav protsess ei võimalda kausta vahetamist"
 
-#: pkg/systemd/terminal.jsx:286
+#: pkg/systemd/terminal.jsx:287
 msgid "Change directory"
 msgstr "Muuda kausta"
 
-#: pkg/systemd/terminal.jsx:290
+#: pkg/systemd/terminal.jsx:291
 msgid ""
 "Changing the directory will forcefully stop the currently running process. "
 "The process can also be stopped manually in the terminal before continuing."
 msgstr ""
 
-#: pkg/systemd/terminal.jsx:298
+#: pkg/systemd/terminal.jsx:299
 msgid "Terminal not available"
 msgstr "Terminal pole saadaval"
 
-#: pkg/systemd/terminal.jsx:298
+#: pkg/systemd/terminal.jsx:299
 msgid "This browser does not support WebGL2."
 msgstr "Selles veebibrauseris puudub WebGL2 tugi."
 
